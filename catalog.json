@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-23",
+ "checkedAt": "2026-11-29",
  "services": [
   {
    "name": "Netflix",
@@ -865,6 +865,11 @@
      "plan": "Pro($200)",
      "price": 200,
      "cycle": "m"
+    },
+    {
+     "plan": "Pro($500)",
+     "price": 500,
+     "cycle": "m"
     }
    ],
    "cur": "USD",
@@ -919,8 +924,13 @@
    "plans": [
     {
      "plan": "Plus",
-     "price": 9.99,
+     "price": 11.99,
      "cycle": "m"
+    },
+    {
+     "plan": "Plus 年額",
+     "price": 119.88,
+     "cycle": "y"
     }
    ],
    "cur": "USD",
@@ -999,6 +1009,11 @@
      "plan": "Pro+ 年額",
      "price": 390,
      "cycle": "y"
+    },
+    {
+     "plan": "Max",
+     "price": 100,
+     "cycle": "m"
     }
    ],
    "cur": "USD",
@@ -1850,7 +1865,38 @@
     "グーグルワークスペース"
    ],
    "category": "ビジネス",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Business Starter",
+     "price": 1045,
+     "cycle": "m"
+    },
+    {
+     "plan": "Business Starter 年額",
+     "price": 10560,
+     "cycle": "y"
+    },
+    {
+     "plan": "Business Standard",
+     "price": 2090,
+     "cycle": "m"
+    },
+    {
+     "plan": "Business Standard 年額",
+     "price": 21120,
+     "cycle": "y"
+    },
+    {
+     "plan": "Business Plus",
+     "price": 3300,
+     "cycle": "m"
+    },
+    {
+     "plan": "Business Plus 年額",
+     "price": 33000,
+     "cycle": "y"
+    }
+   ],
    "domain": "workspace.google.com"
   },
   {
@@ -2127,6 +2173,16 @@
      "plan": "Plus 年額",
      "price": 192,
      "cycle": "y"
+    },
+    {
+     "plan": "Max",
+     "price": 50,
+     "cycle": "m"
+    },
+    {
+     "plan": "Max 年額",
+     "price": 480,
+     "cycle": "y"
     }
    ],
    "cur": "USD",
@@ -2140,7 +2196,38 @@
     "エックス"
    ],
    "category": "その他",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Basic",
+     "price": 368,
+     "cycle": "m"
+    },
+    {
+     "plan": "Basic 年額",
+     "price": 3916,
+     "cycle": "y"
+    },
+    {
+     "plan": "Premium",
+     "price": 980,
+     "cycle": "m"
+    },
+    {
+     "plan": "Premium 年額",
+     "price": 10280,
+     "cycle": "y"
+    },
+    {
+     "plan": "Premium+",
+     "price": 6080,
+     "cycle": "m"
+    },
+    {
+     "plan": "Premium+ 年額",
+     "price": 60040,
+     "cycle": "y"
+    }
+   ],
    "color": "#000000",
    "fg": "#FFFFFF",
    "domain": "x.com"
@@ -2248,7 +2335,23 @@
     "クランチロール"
    ],
    "category": "動画",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Fan",
+     "price": 9.99,
+     "cycle": "m"
+    },
+    {
+     "plan": "Mega Fan",
+     "price": 13.99,
+     "cycle": "m"
+    },
+    {
+     "plan": "Ultimate Fan",
+     "price": 17.99,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "color": "#FFFFFF",
    "fg": "#F47521",
@@ -2431,7 +2534,28 @@
     "エバーノート"
    ],
    "category": "ツール・セキュリティ",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Starter",
+     "price": 1100,
+     "cycle": "m"
+    },
+    {
+     "plan": "Starter 年額",
+     "price": 7099,
+     "cycle": "y"
+    },
+    {
+     "plan": "Advanced",
+     "price": 1799,
+     "cycle": "m"
+    },
+    {
+     "plan": "Advanced 年額",
+     "price": 17899,
+     "cycle": "y"
+    }
+   ],
    "color": "#FFFFFF",
    "fg": "#00A82D",
    "domain": "evernote.com"
@@ -2794,7 +2918,28 @@
    "name": "Medium",
    "keys": [],
    "category": "ニュース・雑誌",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Member",
+     "price": 5,
+     "cycle": "m"
+    },
+    {
+     "plan": "Member 年額",
+     "price": 50,
+     "cycle": "y"
+    },
+    {
+     "plan": "Friend of Medium",
+     "price": 15,
+     "cycle": "m"
+    },
+    {
+     "plan": "Friend of Medium 年額",
+     "price": 150,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "color": "#000000",
    "fg": "#FFFFFF",
@@ -3103,7 +3248,13 @@
     "cookpad"
    ],
    "category": "その他",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "プレミアム",
+     "price": 308,
+     "cycle": "m"
+    }
+   ],
    "color": "#FF9933",
    "fg": "#FFFFFF",
    "domain": "cookpad.com"
@@ -3222,7 +3373,18 @@
    "name": "Loom",
    "keys": [],
    "category": "ツール・セキュリティ",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Business",
+     "price": 18,
+     "cycle": "m"
+    },
+    {
+     "plan": "Business + AI",
+     "price": 24,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "domain": "loom.com"
   },
@@ -3230,7 +3392,18 @@
    "name": "Calendly",
    "keys": [],
    "category": "ツール・セキュリティ",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Standard 年額",
+     "price": 120,
+     "cycle": "y"
+    },
+    {
+     "plan": "Teams 年額",
+     "price": 192,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "calendly.com"
   },
@@ -3539,7 +3712,23 @@
     "コノハ"
    ],
    "category": "開発",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "ベーシック",
+     "price": 1452,
+     "cycle": "m"
+    },
+    {
+     "plan": "スタンダード",
+     "price": 2640,
+     "cycle": "m"
+    },
+    {
+     "plan": "プレミアム",
+     "price": 5280,
+     "cycle": "m"
+    }
+   ],
    "color": "#00BFD6",
    "fg": "#FFFFFF",
    "domain": "conoha.jp"
@@ -3694,7 +3883,28 @@
    "name": "Webflow",
    "keys": [],
    "category": "デザイン・制作",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Basic",
+     "price": 25,
+     "cycle": "m"
+    },
+    {
+     "plan": "Basic 年額",
+     "price": 180,
+     "cycle": "y"
+    },
+    {
+     "plan": "Premium",
+     "price": 39,
+     "cycle": "m"
+    },
+    {
+     "plan": "Premium 年額",
+     "price": 300,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "color": "#146EF5",
    "fg": "#FFFFFF",
@@ -4027,7 +4237,23 @@
    "name": "TIDAL",
    "keys": [],
    "category": "音楽",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Individual",
+     "price": 11.99,
+     "cycle": "m"
+    },
+    {
+     "plan": "Family",
+     "price": 19.99,
+     "cycle": "m"
+    },
+    {
+     "plan": "Student",
+     "price": 6.99,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "domain": "tidal.com"
   },
@@ -4053,7 +4279,18 @@
     "plex"
    ],
    "category": "動画",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "月額",
+     "price": 6.99,
+     "cycle": "m"
+    },
+    {
+     "plan": "年額",
+     "price": 69.99,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "color": "#1F1F1F",
    "fg": "#E5A00D",
@@ -4087,7 +4324,13 @@
     "bandai"
    ],
    "category": "動画",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "見放題",
+     "price": 1100,
+     "cycle": "m"
+    }
+   ],
    "domain": "b-ch.com"
   },
   {
@@ -5025,7 +5268,7 @@
   }
  ],
  "fx": {
-  "USD": 159,
-  "asOf": "2026-11-20"
+  "USD": 160,
+  "asOf": "2026-11-27"
  }
 }
