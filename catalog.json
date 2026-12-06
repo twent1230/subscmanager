@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-29",
+ "checkedAt": "2026-12-06",
  "services": [
   {
    "name": "Netflix",
@@ -281,6 +281,11 @@
      "cycle": "m"
     },
     {
+     "plan": "Baseball 年間(一括払い)",
+     "price": 27600,
+     "cycle": "y"
+    },
+    {
      "plan": "Global",
      "price": 980,
      "cycle": "m"
@@ -349,6 +354,11 @@
     {
      "plan": "DMMプレミアム",
      "price": 550,
+     "cycle": "m"
+    },
+    {
+     "plan": "DMMプレミアム(アプリ内課金)",
+     "price": 650,
      "cycle": "m"
     }
    ],
@@ -503,6 +513,11 @@
      "plan": "ファミリー 年額",
      "price": 19800,
      "cycle": "y"
+    },
+    {
+     "plan": "学生",
+     "price": 680,
+     "cycle": "m"
     }
    ],
    "fg": "#25D1DA",
@@ -1439,13 +1454,18 @@
    "category": "通信",
    "plans": [
     {
-     "plan": "30GB",
-     "price": 2970,
+     "plan": "40GB",
+     "price": 3135,
      "cycle": "m"
     },
     {
-     "plan": "110GB",
-     "price": 4950,
+     "plan": "60GB",
+     "price": 4125,
+     "cycle": "m"
+    },
+    {
+     "plan": "120GB",
+     "price": 5115,
      "cycle": "m"
     }
    ],
@@ -1601,8 +1621,8 @@
    "category": "マッチング",
    "plans": [
     {
-     "plan": "1か月プラン(カード)",
-     "price": 3600,
+     "plan": "1か月プラン",
+     "price": 4260,
      "cycle": "m"
     }
    ],
@@ -1852,6 +1872,11 @@
      "plan": "Professional",
      "price": 15,
      "cycle": "m"
+    },
+    {
+     "plan": "Professional 年額",
+     "price": 192,
+     "cycle": "y"
     }
    ],
    "cur": "USD",
@@ -2258,7 +2283,38 @@
    "name": "Runway",
    "keys": [],
    "category": "AI・仕事効率化",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Standard",
+     "price": 15,
+     "cycle": "m"
+    },
+    {
+     "plan": "Standard 年額",
+     "price": 144,
+     "cycle": "y"
+    },
+    {
+     "plan": "Pro",
+     "price": 35,
+     "cycle": "m"
+    },
+    {
+     "plan": "Pro 年額",
+     "price": 336,
+     "cycle": "y"
+    },
+    {
+     "plan": "Max",
+     "price": 95,
+     "cycle": "m"
+    },
+    {
+     "plan": "Max 年額",
+     "price": 912,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "runwayml.com"
   },
@@ -2268,7 +2324,18 @@
     "v0"
    ],
    "category": "AI・仕事効率化",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Plus",
+     "price": 30,
+     "cycle": "m"
+    },
+    {
+     "plan": "Business",
+     "price": 100,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "domain": "v0.dev"
   },
@@ -2325,7 +2392,23 @@
    "name": "Typeless",
    "keys": [],
    "category": "AI・仕事効率化",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Pro",
+     "price": 30,
+     "cycle": "m"
+    },
+    {
+     "plan": "Pro 年額",
+     "price": 144,
+     "cycle": "y"
+    },
+    {
+     "plan": "Ultra",
+     "price": 200,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "domain": "typeless.com"
   },
@@ -2608,10 +2691,42 @@
     "ノードvpn"
    ],
    "category": "ツール・セキュリティ",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Basic",
+     "price": 14.99,
+     "cycle": "m"
+    },
+    {
+     "plan": "Basic 年額",
+     "price": 139.08,
+     "cycle": "y"
+    },
+    {
+     "plan": "Complete",
+     "price": 19.99,
+     "cycle": "m"
+    },
+    {
+     "plan": "Complete 年額",
+     "price": 219.48,
+     "cycle": "y"
+    },
+    {
+     "plan": "Prime",
+     "price": 29.99,
+     "cycle": "m"
+    },
+    {
+     "plan": "Prime 年額",
+     "price": 296.28,
+     "cycle": "y"
+    }
+   ],
    "color": "#FFFFFF",
    "fg": "#4687FF",
-   "domain": "nordvpn.com"
+   "domain": "nordvpn.com",
+   "cur": "USD"
   },
   {
    "name": "ExpressVPN",
@@ -2653,7 +2768,18 @@
    "name": "Sketch",
    "keys": [],
    "category": "デザイン・制作",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Standard 年額",
+     "price": 144,
+     "cycle": "y"
+    },
+    {
+     "plan": "Mac-only 年額",
+     "price": 120,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "color": "#FFFFFF",
    "fg": "#F7B500",
@@ -2737,10 +2863,27 @@
     "ストラバ"
    ],
    "category": "フィットネス・健康",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "月額",
+     "price": 11.99,
+     "cycle": "m"
+    },
+    {
+     "plan": "年額",
+     "price": 79.99,
+     "cycle": "y"
+    },
+    {
+     "plan": "ファミリー 年額",
+     "price": 139.99,
+     "cycle": "y"
+    }
+   ],
    "color": "#FC4C02",
    "fg": "#FFFFFF",
-   "domain": "strava.com"
+   "domain": "strava.com",
+   "cur": "USD"
   },
   {
    "name": "Calm",
@@ -3078,7 +3221,18 @@
    "name": "Windsurf",
    "keys": [],
    "category": "AI・仕事効率化",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Pro",
+     "price": 20,
+     "cycle": "m"
+    },
+    {
+     "plan": "Max",
+     "price": 200,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "domain": "windsurf.com"
   },
@@ -3086,7 +3240,18 @@
    "name": "Jasper",
    "keys": [],
    "category": "AI・仕事効率化",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Pro",
+     "price": 69,
+     "cycle": "m"
+    },
+    {
+     "plan": "Pro 年額",
+     "price": 708,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "jasper.ai"
   },
@@ -3951,7 +4116,28 @@
    "name": "Aqua Voice",
    "keys": [],
    "category": "AI・仕事効率化",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Pro",
+     "price": 12,
+     "cycle": "m"
+    },
+    {
+     "plan": "Pro 年額",
+     "price": 120,
+     "cycle": "y"
+    },
+    {
+     "plan": "Max",
+     "price": 24,
+     "cycle": "m"
+    },
+    {
+     "plan": "Max 年額",
+     "price": 228,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "withaqua.com"
   },
@@ -4791,7 +4977,28 @@
    "name": "Synthesia",
    "keys": [],
    "category": "AI・仕事効率化",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Starter",
+     "price": 19,
+     "cycle": "m"
+    },
+    {
+     "plan": "Starter 年額",
+     "price": 168,
+     "cycle": "y"
+    },
+    {
+     "plan": "Pro",
+     "price": 89,
+     "cycle": "m"
+    },
+    {
+     "plan": "Pro 年額",
+     "price": 708,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "synthesia.io"
   },
@@ -4807,7 +5014,38 @@
    "name": "Pika",
    "keys": [],
    "category": "AI・仕事効率化",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Starter",
+     "price": 10,
+     "cycle": "m"
+    },
+    {
+     "plan": "Starter 年額",
+     "price": 96,
+     "cycle": "y"
+    },
+    {
+     "plan": "Creator",
+     "price": 35,
+     "cycle": "m"
+    },
+    {
+     "plan": "Creator 年額",
+     "price": 336,
+     "cycle": "y"
+    },
+    {
+     "plan": "Fancy",
+     "price": 95,
+     "cycle": "m"
+    },
+    {
+     "plan": "Fancy 年額",
+     "price": 912,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "pika.art"
   },
@@ -4852,7 +5090,23 @@
     "ビズメイツ"
    ],
    "category": "学習",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "毎日1レッスン",
+     "price": 14850,
+     "cycle": "m"
+    },
+    {
+     "plan": "毎日2レッスン",
+     "price": 21450,
+     "cycle": "m"
+    },
+    {
+     "plan": "月15回",
+     "price": 14850,
+     "cycle": "m"
+    }
+   ],
    "domain": "bizmates.jp"
   },
   {
@@ -5026,7 +5280,13 @@
     "アメックス"
    ],
    "category": "クレジットカード",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "年会費",
+     "price": 39600,
+     "cycle": "y"
+    }
+   ],
    "color": "#006FCF",
    "fg": "#FFFFFF",
    "domain": "americanexpress.com"
@@ -5038,7 +5298,13 @@
     "アメックス"
    ],
    "category": "クレジットカード",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "年会費",
+     "price": 165000,
+     "cycle": "y"
+    }
+   ],
    "color": "#006FCF",
    "fg": "#FFFFFF",
    "domain": "americanexpress.com"
@@ -5097,7 +5363,13 @@
     "luxury card"
    ],
    "category": "クレジットカード",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "年会費",
+     "price": 55000,
+     "cycle": "y"
+    }
+   ],
    "color": "#000000",
    "fg": "#FFFFFF",
    "domain": "luxurycard.co.jp"
@@ -5108,7 +5380,13 @@
     "luxury card"
    ],
    "category": "クレジットカード",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "年会費",
+     "price": 110000,
+     "cycle": "y"
+    }
+   ],
    "color": "#000000",
    "fg": "#FFFFFF",
    "domain": "luxurycard.co.jp"
@@ -5119,7 +5397,13 @@
     "luxury card"
    ],
    "category": "クレジットカード",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "年会費",
+     "price": 220000,
+     "cycle": "y"
+    }
+   ],
    "color": "#000000",
    "fg": "#D4AF37",
    "domain": "luxurycard.co.jp"
@@ -5132,7 +5416,13 @@
     "marriott"
    ],
    "category": "クレジットカード",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "年会費",
+     "price": 34100,
+     "cycle": "y"
+    }
+   ],
    "color": "#006FCF",
    "fg": "#FFFFFF",
    "domain": "americanexpress.com"
@@ -5145,7 +5435,13 @@
     "marriott"
    ],
    "category": "クレジットカード",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "年会費",
+     "price": 82500,
+     "cycle": "y"
+    }
+   ],
    "color": "#006FCF",
    "fg": "#FFFFFF",
    "domain": "americanexpress.com"
@@ -5268,7 +5564,7 @@
   }
  ],
  "fx": {
-  "USD": 160,
-  "asOf": "2026-11-27"
+  "USD": 161,
+  "asOf": "2026-12-04"
  }
 }
