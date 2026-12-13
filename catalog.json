@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-06",
+ "checkedAt": "2026-12-14",
  "services": [
   {
    "name": "Netflix",
@@ -2129,7 +2129,28 @@
    "name": "Heroku",
    "keys": [],
    "category": "開発",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Eco",
+     "price": 5,
+     "cycle": "m"
+    },
+    {
+     "plan": "Basic",
+     "price": 7,
+     "cycle": "m"
+    },
+    {
+     "plan": "Standard-1X",
+     "price": 25,
+     "cycle": "m"
+    },
+    {
+     "plan": "Standard-2X",
+     "price": 50,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "color": "#430098",
    "fg": "#FFFFFF",
@@ -2541,7 +2562,18 @@
    "name": "PlanetScale",
    "keys": [],
    "category": "開発",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "PS-5",
+     "price": 5,
+     "cycle": "m"
+    },
+    {
+     "plan": "PS-10",
+     "price": 10,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "domain": "planetscale.com"
   },
@@ -2900,7 +2932,28 @@
     "チャットワーク"
    ],
    "category": "ビジネス",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "スタンダード",
+     "price": 924,
+     "cycle": "m"
+    },
+    {
+     "plan": "スタンダード 年額",
+     "price": 9240,
+     "cycle": "y"
+    },
+    {
+     "plan": "プロフェッショナル",
+     "price": 1584,
+     "cycle": "m"
+    },
+    {
+     "plan": "プロフェッショナル 年額",
+     "price": 15840,
+     "cycle": "y"
+    }
+   ],
    "color": "#FFFFFF",
    "fg": "#E4002B",
    "domain": "chatwork.com"
@@ -3189,7 +3242,18 @@
    "name": "Render",
    "keys": [],
    "category": "開発",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Pro",
+     "price": 25,
+     "cycle": "m"
+    },
+    {
+     "plan": "Scale",
+     "price": 499,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "domain": "render.com"
   },
@@ -3213,7 +3277,23 @@
    "name": "Upstash",
    "keys": [],
    "category": "開発",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Fixed 250MB",
+     "price": 10,
+     "cycle": "m"
+    },
+    {
+     "plan": "Fixed 1GB",
+     "price": 20,
+     "cycle": "m"
+    },
+    {
+     "plan": "Fixed 5GB",
+     "price": 100,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "domain": "upstash.com"
   },
@@ -3259,7 +3339,18 @@
    "name": "Copy.ai",
    "keys": [],
    "category": "AI・仕事効率化",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Chat",
+     "price": 29,
+     "cycle": "m"
+    },
+    {
+     "plan": "Chat 年額",
+     "price": 288,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "copy.ai"
   },
@@ -3324,7 +3415,23 @@
     "monday"
    ],
    "category": "ビジネス",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Basic 年額",
+     "price": 108,
+     "cycle": "y"
+    },
+    {
+     "plan": "Standard 年額",
+     "price": 144,
+     "cycle": "y"
+    },
+    {
+     "plan": "Pro 年額",
+     "price": 228,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "monday.com"
   },
@@ -3367,7 +3474,28 @@
    "name": "Zendesk",
    "keys": [],
    "category": "ビジネス",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Suite Team",
+     "price": 69,
+     "cycle": "m"
+    },
+    {
+     "plan": "Suite Team 年額",
+     "price": 660,
+     "cycle": "y"
+    },
+    {
+     "plan": "Suite Professional",
+     "price": 149,
+     "cycle": "m"
+    },
+    {
+     "plan": "Suite Professional 年額",
+     "price": 1380,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "zendesk.com"
   },
@@ -3391,7 +3519,28 @@
    "name": "Cloudinary",
    "keys": [],
    "category": "開発",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Plus",
+     "price": 99,
+     "cycle": "m"
+    },
+    {
+     "plan": "Plus 年額",
+     "price": 1068,
+     "cycle": "y"
+    },
+    {
+     "plan": "Advanced",
+     "price": 249,
+     "cycle": "m"
+    },
+    {
+     "plan": "Advanced 年額",
+     "price": 2688,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "cloudinary.com"
   },
@@ -3716,7 +3865,18 @@
     "adobe"
    ],
    "category": "デザイン・制作",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Lightroom 年間(月々払い)",
+     "price": 1480,
+     "cycle": "m"
+    },
+    {
+     "plan": "Lightroom 年間(一括払い)",
+     "price": 14080,
+     "cycle": "y"
+    }
+   ],
    "color": "#001E36",
    "fg": "#31A8FF",
    "domain": "adobe.com"
@@ -3779,7 +3939,13 @@
     "ツイッチ"
    ],
    "category": "動画",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Turbo",
+     "price": 11.99,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "color": "#9146FF",
    "fg": "#FFFFFF",
@@ -3918,7 +4084,28 @@
    "name": "Semrush",
    "keys": [],
    "category": "ビジネス",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "SEO",
+     "price": 139,
+     "cycle": "m"
+    },
+    {
+     "plan": "Starter",
+     "price": 199,
+     "cycle": "m"
+    },
+    {
+     "plan": "Pro+",
+     "price": 299,
+     "cycle": "m"
+    },
+    {
+     "plan": "Advanced",
+     "price": 549,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "domain": "semrush.com"
   },
@@ -3963,7 +4150,28 @@
    "name": "Hootsuite",
    "keys": [],
    "category": "ビジネス",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Standard",
+     "price": 149,
+     "cycle": "m"
+    },
+    {
+     "plan": "Standard 年額",
+     "price": 1188,
+     "cycle": "y"
+    },
+    {
+     "plan": "Advanced",
+     "price": 499,
+     "cycle": "m"
+    },
+    {
+     "plan": "Advanced 年額",
+     "price": 4788,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "hootsuite.com"
   },
@@ -4082,7 +4290,48 @@
     "ワードプレス"
    ],
    "category": "開発",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "パーソナル",
+     "price": 1408,
+     "cycle": "m"
+    },
+    {
+     "plan": "パーソナル 年額",
+     "price": 7656,
+     "cycle": "y"
+    },
+    {
+     "plan": "プレミアム",
+     "price": 2750,
+     "cycle": "m"
+    },
+    {
+     "plan": "プレミアム 年額",
+     "price": 14520,
+     "cycle": "y"
+    },
+    {
+     "plan": "ビジネス",
+     "price": 6160,
+     "cycle": "m"
+    },
+    {
+     "plan": "ビジネス 年額",
+     "price": 46200,
+     "cycle": "y"
+    },
+    {
+     "plan": "コマース",
+     "price": 11000,
+     "cycle": "m"
+    },
+    {
+     "plan": "コマース 年額",
+     "price": 84480,
+     "cycle": "y"
+    }
+   ],
    "color": "#3858E9",
    "fg": "#FFFFFF",
    "domain": "wordpress.com"
@@ -4447,7 +4696,43 @@
    "name": "Deezer",
    "keys": [],
    "category": "音楽",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Premium",
+     "price": 11.99,
+     "cycle": "m"
+    },
+    {
+     "plan": "Premium 年額",
+     "price": 107.99,
+     "cycle": "y"
+    },
+    {
+     "plan": "Duo",
+     "price": 15.99,
+     "cycle": "m"
+    },
+    {
+     "plan": "Duo 年額",
+     "price": 174.99,
+     "cycle": "y"
+    },
+    {
+     "plan": "Family",
+     "price": 19.99,
+     "cycle": "m"
+    },
+    {
+     "plan": "Family 年額",
+     "price": 218.99,
+     "cycle": "y"
+    },
+    {
+     "plan": "Student",
+     "price": 5.99,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "domain": "deezer.com"
   },
@@ -4566,7 +4851,18 @@
    "name": "Frame.io",
    "keys": [],
    "category": "デザイン・制作",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Pro",
+     "price": 15,
+     "cycle": "m"
+    },
+    {
+     "plan": "Team",
+     "price": 25,
+     "cycle": "m"
+    }
+   ],
    "cur": "USD",
    "domain": "frame.io"
   },
@@ -4671,7 +4967,28 @@
    "name": "Datadog",
    "keys": [],
    "category": "開発",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Infrastructure Pro(1ホスト)",
+     "price": 18,
+     "cycle": "m"
+    },
+    {
+     "plan": "Infrastructure Pro(1ホスト) 年額",
+     "price": 180,
+     "cycle": "y"
+    },
+    {
+     "plan": "Infrastructure Enterprise(1ホスト)",
+     "price": 27,
+     "cycle": "m"
+    },
+    {
+     "plan": "Infrastructure Enterprise(1ホスト) 年額",
+     "price": 276,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "datadoghq.com"
   },
@@ -4688,7 +5005,28 @@
    "name": "Logo.dev",
    "keys": [],
    "category": "開発",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "Startup",
+     "price": 50,
+     "cycle": "m"
+    },
+    {
+     "plan": "Startup 年額",
+     "price": 400,
+     "cycle": "y"
+    },
+    {
+     "plan": "Pro",
+     "price": 180,
+     "cycle": "m"
+    },
+    {
+     "plan": "Pro 年額",
+     "price": 1800,
+     "cycle": "y"
+    }
+   ],
    "cur": "USD",
    "domain": "logo.dev"
   },
@@ -5115,7 +5453,48 @@
     "kimini"
    ],
    "category": "学習",
-   "plans": [],
+   "plans": [
+    {
+     "plan": "スタンダードPlusプラン",
+     "price": 7480,
+     "cycle": "m"
+    },
+    {
+     "plan": "スタンダードプラン",
+     "price": 6380,
+     "cycle": "m"
+    },
+    {
+     "plan": "ウィークデイPlusプラン",
+     "price": 5940,
+     "cycle": "m"
+    },
+    {
+     "plan": "ウィークデイプラン",
+     "price": 4840,
+     "cycle": "m"
+    },
+    {
+     "plan": "月8回プラン",
+     "price": 4840,
+     "cycle": "m"
+    },
+    {
+     "plan": "月6回プラン",
+     "price": 3630,
+     "cycle": "m"
+    },
+    {
+     "plan": "月4回プラン",
+     "price": 2420,
+     "cycle": "m"
+    },
+    {
+     "plan": "月2回プラン",
+     "price": 1210,
+     "cycle": "m"
+    }
+   ],
    "domain": "kimini.online"
   },
   {
@@ -5565,6 +5944,6 @@
  ],
  "fx": {
   "USD": 161,
-  "asOf": "2026-12-04"
+  "asOf": "2026-12-11"
  }
 }
